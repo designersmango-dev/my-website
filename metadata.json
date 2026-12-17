@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Voyages",
+  "description": "Curated seasonal travel destinations, 3-month trip schedules, smart trip search, and online client content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
